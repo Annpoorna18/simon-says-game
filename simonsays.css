@@ -1,0 +1,126 @@
+/* General body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a1a; /* Dark background */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Header Styling */
+h1, h2 {
+    margin: 10px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: rgb(215, 62, 62);
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    color: #f4b400;
+}
+
+/* Level container styling */
+.level-container {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Styling for level display */
+#level-display {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+/* Container for buttons */
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* Lines for the button layout */
+.line-one, .line-two {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Button styling */
+.btn {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%; /* Rounded corners */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    position: relative;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+/* Button colors */
+.red {
+    background-color: #ff4c4c; /* Bold red shade */
+}
+
+.green {
+    background-color: #18ea69;
+}
+
+.yellow {
+    background-color: #f4b400;
+}
+
+.blue {
+    background-color: #6495ed;
+}
+
+/* Hover effect for buttons */
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.7);
+}
+
+/* Active button effect (when pressed) */
+.btn.active {
+    transform: scale(0.9);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .btn {
+        width: 140px;
+        height: 140px;
+        font-size: 1.8rem;
+    }
+
+    .line-one, .line-two {
+        flex-direction: column;
+    }
+}
